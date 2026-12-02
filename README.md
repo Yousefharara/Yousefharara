@@ -36,7 +36,7 @@
 
 ---
 
-## 🏰 About Me
+ 🏰 About Me
 
 Hey! I'm **Yousef Harara**, a Frontend & Software Developer passionate about building modern, interactive, and user-focused web experiences.
 
